@@ -32,3 +32,8 @@ concurrency:
 jobs:
   check-pr-title:
     uses: $/.github/workflows/check-pr-title.yaml
+    with:
+      scopes: |
+        trainer
+        docs
+      require-scope: true
